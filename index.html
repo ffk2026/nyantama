@@ -140,6 +140,17 @@ aside h2:first-child { margin-top: 0; }
 #hint.live { font-size: 20px; font-weight: bold; opacity: 1; color: var(--accent); text-shadow: 0 0 4px #fff, 0 0 4px #fff; }
 .badge { font-size: 12px; border: 2px solid var(--border); border-radius: 10px; padding: 4px 8px; background: #fff; opacity: 0.45; }
 .badge.got { opacity: 1; background: #fff3c4; border-color: #e5b93c; }
+/* --- ほかの作品へのリンク --- */
+.other {
+  display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 8px 12px 8px 8px;
+  border: 2px solid var(--border); border-radius: 14px; background: #fff;
+  color: var(--ink); text-decoration: none; font-size: 12px; line-height: 1.5; transition: transform 0.1s;
+}
+.other:hover { border-color: var(--accent); }
+.other:active { transform: scale(0.97); }
+.other img { flex: none; width: 72px; height: 94px; object-fit: cover; object-position: right center; border-radius: 8px; background: #e8dfd0; }
+.other small { display: block; font-size: 11px; opacity: 0.7; }
+.other b { display: block; font-size: 16px; margin: 1px 0 2px; }
 
 @media (max-width: 820px) {
   body { grid-template-columns: 1fr; }
@@ -266,6 +277,10 @@ aside h2:first-child { margin-top: 0; }
     <button class="btn" id="copyBtn">リンクをコピー</button>
   </div>
   <p class="note" id="records"></p>
+  <a class="other" href="https://ffk2026.github.io/nyantama-tower/" target="_blank" rel="noopener">
+    <img src="https://ffk2026.github.io/nyantama-tower/og.png" alt="" loading="lazy" width="72" height="94">
+    <span><small>ぶんぶん堂のほかの作品</small><b>にゃんたまタワー →</b>クレーンでつまんだ猫を、どこまで高く積めるか</span>
+  </a>
 
   <h2>実績 <span id="badgeCount"></span></h2>
   <div class="chips" id="badges"></div>
